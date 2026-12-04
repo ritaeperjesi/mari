@@ -1,8 +1,8 @@
-/* Próba: Montserrat (vastag, nagybetűs címek) + Karla (szövegtörzs) + Mali (kézírásos kiemelések, mint élesben) */
+/* Próba: csak két betűtípus — Montserrat (címek, kiemelések, gombok) + Karla (szöveg, menü) */
 :root {
   --serif: "Karla", system-ui, sans-serif;
   --head: "Montserrat", system-ui, sans-serif;
-  --hand: "Mali", "Comic Sans MS", cursive;
+  --hand: "Montserrat", system-ui, sans-serif;
 }
 body { font-size: 18px; }
 h1, h2, h3, .brand { font-family: var(--head); font-weight: 800; letter-spacing: 0; }
@@ -17,3 +17,5 @@ h3 { font-size: 1.25rem; }
 .photo span { font-family: var(--serif); font-weight: 700; }
 .preview-bar { background: var(--ink); color: var(--cream); text-align: center; font-size: .9rem; padding: .5rem 1rem; font-family: var(--serif); }
 .preview-bar a { color: var(--mint); }
+.hand { font-family: var(--hand); font-weight: 700; letter-spacing: 0; }
+.nav nav a:not(.btn) { font-family: var(--serif); }
