@@ -452,3 +452,41 @@ a.who-card { display: block; text-decoration: none; color: inherit; cursor: poin
 .arrive .label { font-size: 1.1rem; margin-bottom: .6rem; }
 .arrive .tip { background: var(--mint); transform: rotate(1deg); }
 @media (max-width: 760px) { .arrive-grid { grid-template-columns: 1fr; } }
+
+/* ================= GYIK ================= */
+.faq { padding: 4rem clamp(1rem, 5vw, 5rem) 5rem; }
+.faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 1.2rem; }
+.faq-item {
+  background: #fff9f4;
+  border: 2px solid var(--ink);
+  border-radius: 24px;
+  box-shadow: 5px 5px 0 var(--ink);
+  overflow: hidden;
+}
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.2rem 3.6rem 1.2rem 1.6rem;
+  font-size: 1.2rem;
+  position: relative;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+";
+  position: absolute; right: 1.2rem; top: 50%; transform: translateY(-50%);
+  width: 34px; height: 34px; display: grid; place-items: center;
+  font-family: var(--hand); font-weight: 700; font-size: 1.3rem;
+  background: var(--mint); border: 2px solid var(--ink); border-radius: 50%;
+  transition: transform .2s;
+}
+.faq-item[open] summary::after { content: "–"; background: var(--pink); }
+.faq-item[open] summary { border-bottom: 1px dashed var(--pink-deep); }
+.faq-item p { margin: 0; padding: 1rem 1.6rem 1.4rem; }
+.rules h2 { margin-bottom: .3rem; }
+.rule-list { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .9rem; }
+.rule-list li { position: relative; padding-left: 2.2rem; }
+.rule-list li::before {
+  content: ""; position: absolute; left: 0; top: .2em; width: 1.4rem; height: 1.4rem;
+  background: var(--sand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='%23f1e6dd'%3E%3Cellipse cx='32' cy='42' rx='14' ry='12'/%3E%3Cellipse cx='14' cy='26' rx='6' ry='8'/%3E%3Cellipse cx='25' cy='15' rx='6' ry='8'/%3E%3Cellipse cx='39' cy='15' rx='6' ry='8'/%3E%3Cellipse cx='50' cy='26' rx='6' ry='8'/%3E%3C/svg%3E") center / 75% no-repeat;
+  border-radius: 50%;
+}
