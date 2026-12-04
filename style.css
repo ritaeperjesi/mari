@@ -208,7 +208,7 @@ footer p { margin: 0; }
   body { font-size: 17px; }
   .nav { flex-wrap: wrap; row-gap: .4rem; padding-bottom: .5rem; }
   .nav nav { width: 100%; gap: 1.1rem; overflow-x: auto; white-space: nowrap; font-size: .9rem; padding-bottom: .2rem; }
-  .nav nav .btn-small { display: none; }
+  .nav nav .btn-small { padding: .25em .9em; font-size: .85rem; }
   .hero { padding-top: 3rem; padding-bottom: 5rem; }
   .checker-arc { right: -620px; opacity: .7; }
   .paws svg { width: 30px; height: 30px; opacity: .5; left: calc(var(--x) + 30%); }
@@ -223,7 +223,7 @@ footer p { margin: 0; }
 }
 
 /* ================= Rólam aloldal ================= */
-.nav nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+.nav nav a[aria-current="page"]:not(.btn) { text-decoration: underline; text-underline-offset: 4px; }
 .page-head {
   background: var(--sand);
   text-align: center;
@@ -534,3 +534,28 @@ a.who-card { display: block; text-decoration: none; color: inherit; cursor: poin
 .svc-meta .price { font-family: var(--hand); font-weight: 700; font-size: 1.1rem; }
 p.svc-meta { display: block; font-family: var(--hand); font-size: .9rem; }
 .svc-notes { max-width: 1100px; margin: 2rem auto 0; }
+
+/* ================= Foglalás ================= */
+.lead-note { margin-top: 1.4rem !important; font-size: 1.05rem; }
+.rolad-intro p + p { margin-top: 1rem; }
+.book-steps { padding: 1rem clamp(1rem, 5vw, 5rem) 4rem; }
+.book-steps ol { list-style: none; padding: 0; margin: 0 auto; max-width: 1150px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.book-steps li.loc-card { position: relative; padding-top: 2.4rem; }
+.book-steps h3 { font-size: 1.2rem; }
+.place-list { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .7rem; font-size: .95rem; }
+.place-list li { background: var(--cream); border-radius: 14px; padding: .6rem .8rem; }
+.small-link { font-size: .95rem; }
+.calendar-slot { padding: 1rem clamp(1rem, 5vw, 5rem) 4rem; }
+.calendar-ph {
+  max-width: 1150px; margin: 0 auto; min-height: 260px;
+  border: 3px dashed var(--slate); border-radius: 32px;
+  background: repeating-linear-gradient(45deg, rgba(191,224,216,.35) 0 18px, transparent 18px 36px);
+  display: grid; place-content: center; text-align: center; gap: .4rem; padding: 2rem;
+}
+.calendar-ph .hand { font-size: 1.5rem; margin: 0; }
+.calendar-ph a { text-decoration: none; border-bottom: 2px solid var(--pink-deep); }
+.info-sec.reminders { background: var(--pink); }
+.pin-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.1rem; }
+.pin-list li { display: flex; gap: .8rem; align-items: flex-start; }
+.pin-list a { border-bottom: 2px solid var(--pink-deep); text-decoration: none; }
+@media (max-width: 900px) { .book-steps ol { grid-template-columns: 1fr; gap: 2.4rem; } }
