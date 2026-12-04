@@ -490,3 +490,31 @@ a.who-card { display: block; text-decoration: none; color: inherit; cursor: poin
   background: var(--sand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='%23f1e6dd'%3E%3Cellipse cx='32' cy='42' rx='14' ry='12'/%3E%3Cellipse cx='14' cy='26' rx='6' ry='8'/%3E%3Cellipse cx='25' cy='15' rx='6' ry='8'/%3E%3Cellipse cx='39' cy='15' rx='6' ry='8'/%3E%3Cellipse cx='50' cy='26' rx='6' ry='8'/%3E%3C/svg%3E") center / 75% no-repeat;
   border-radius: 50%;
 }
+
+/* GYIK: további részek */
+.jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; padding: 2rem 1rem 0; }
+.jump a { font-family: var(--hand); font-weight: 700; font-size: .9rem; text-decoration: none; background: var(--pink); border-radius: 999px; padding: .35em 1em; }
+.jump a:hover { background: var(--mint); }
+.faq, .info-sec, .rules { scroll-margin-top: 4rem; }
+.info-sec { padding: 4.5rem clamp(1rem, 5vw, 5rem); }
+.info-sec:nth-of-type(odd) { background: var(--cream); }
+.info-sec.contact-sec { background: repeating-conic-gradient(var(--mint) 0 25%, var(--cream) 0 50%) 0 0 / 90px 90px; }
+.info-sec.legal { background: var(--pink); }
+.info-card {
+  max-width: 860px; margin: 0 auto;
+  background: #fff9f4;
+  border: 2px solid var(--ink);
+  border-radius: 32px;
+  padding: clamp(1.4rem, 4vw, 2.6rem);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+.info-card h3 { margin-top: 1.6rem; font-size: 1.25rem; }
+.contact-links { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .5rem; font-size: 1.1rem; }
+.contact-links a, .contact a { text-decoration: none; border-bottom: 2px solid var(--pink-deep); }
+.contact-links a:hover, .contact a:hover { border-color: var(--ink); }
+.data-list { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.2rem; margin: 0; }
+.data-list dt { font-weight: 600; }
+.data-list dd { margin: 0; }
+.teaor { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+.teaor .code { font-family: var(--hand); font-weight: 700; background: var(--mint); border-radius: 8px; padding: 0 .4em; }
+@media (max-width: 560px) { .data-list { grid-template-columns: 1fr; } .data-list dd { margin-bottom: .5rem; } }
