@@ -1,24 +1,17 @@
-/* Próba: Moonlith February-szerű pár — Outfit (sans) + Ms Madi (kézírás) */
+/* Próba: Roboto Slab (címek; az Arvo-hoz hasonló, de van benne ő/ű) + Lato (szövegtörzs) */
 :root {
-  --serif: "Outfit", system-ui, sans-serif;
-  --hand: "Outfit", system-ui, sans-serif;
-  --script: "Ms Madi", cursive;
+  --serif: "Lato", system-ui, sans-serif;
+  --head: "Roboto Slab", Georgia, serif;
+  --hand: "Roboto Slab", Georgia, serif;
 }
-body { font-weight: 300; letter-spacing: .01em; }
-h1, h2 { font-family: var(--serif); font-weight: 800; text-transform: uppercase; letter-spacing: .01em; line-height: 1.05; }
-h1 em { font-style: normal; color: var(--copper); }
-h3 { font-weight: 500; }
-strong { font-weight: 600; }
-.hand { font-family: var(--script); font-weight: 400; letter-spacing: 0; text-transform: none; font-size: 2.2rem; line-height: 1.1; }
-.hand.big { font-size: 2.6rem; }
-.tilt { font-size: 2.6rem; }
-.hero .subtitle { font-family: var(--serif); font-weight: 500; font-size: clamp(1.1rem, 2vw, 1.4rem); letter-spacing: .02em; }
-.quote .hand { font-size: clamp(2.6rem, 6vw, 3.8rem); }
-.quote .serif { font-weight: 400; }
-.btn, .link, .brand, .num, .chip, .pick { font-family: var(--serif); font-weight: 700; letter-spacing: .04em; }
-.brand { text-transform: uppercase; font-weight: 800; }
-.brand span { font-family: var(--script); text-transform: none; font-size: 1.5rem; font-weight: 400; margin-left: .2rem; }
-.card .hand, .contact-card .hand { font-size: 1.9rem; }
-.photo span { font-family: var(--serif); }
-.preview-bar { background: var(--ink); color: var(--cream); text-align: center; font-size: .9rem; padding: .5rem 1rem; }
+h1, h2, h3, .brand { font-family: var(--head); font-weight: 700; letter-spacing: 0; }
+h1 { line-height: 1.1; }
+h1 em { font-style: normal; font-weight: 400; }
+h3 { font-weight: 700; font-size: 1.3rem; }
+.brand span { font-family: var(--head); font-weight: 400; }
+.hand { font-family: var(--hand); font-weight: 700; letter-spacing: .01em; }
+.btn, .link, .num, .chip, .pick { font-family: var(--serif); font-weight: 900; letter-spacing: .03em; }
+.quote .serif { font-family: var(--head); font-weight: 400; }
+.photo span { font-family: var(--serif); font-weight: 700; }
+.preview-bar { background: var(--ink); color: var(--cream); text-align: center; font-size: .9rem; padding: .5rem 1rem; font-family: var(--serif); }
 .preview-bar a { color: var(--mint); }
