@@ -569,3 +569,4 @@ p.svc-meta { display: block; font-family: var(--hand); font-size: .9rem; }
 .loc-banner.logo-light { object-fit: contain; background: #fff; padding: .8rem 1rem; }
 .gallery-4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 560px) { .gallery-4 { grid-template-columns: repeat(2, 1fr); } }
+.gallery-2 { grid-template-columns: repeat(2, 1fr); }
