@@ -619,3 +619,14 @@ h3 { font-size: 1.25rem; }
 .photo span { font-family: var(--serif); font-weight: 700; }
 .hand { font-family: var(--hand); font-weight: 700; letter-spacing: 0; }
 .nav nav a:not(.btn) { font-family: var(--serif); }
+
+/* Nyelvváltó (HU | EN) */
+.lang-switch { display: inline-flex; align-items: center; gap: .15rem; font-family: var(--head); font-size: .8rem; font-weight: 700; border: 2px solid var(--ink); border-radius: 999px; padding: .1rem .2rem; white-space: nowrap; }
+.lang-switch b, .lang-switch a { padding: .15rem .5rem; border-radius: 999px; text-decoration: none; color: var(--ink); }
+.lang-switch b { background: var(--ink); color: var(--cream); }
+.lang-switch a:hover { background: var(--pink); }
+.nav nav .lang-switch a { font-family: var(--head); }
+@media (max-width: 760px) {
+  .nav .lang-switch { position: absolute; top: 1rem; right: 1rem; }
+  .nav .brand { padding-right: 6rem; }
+}
