@@ -341,3 +341,28 @@ footer p { margin: 0; }
 
 @media (max-width: 1000px) { .who { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .who { grid-template-columns: 1fr; } .who-card img { max-width: 120px; } }
+
+/* Rólad: kiválasztó + szolgáltatások */
+a.who-card { display: block; text-decoration: none; color: inherit; cursor: pointer; }
+.who-card .pick { display: inline-block; margin: 0; font-size: 1rem; border-bottom: 2px solid currentColor; }
+.who-card[aria-pressed="true"] { background: var(--pink); transform: translateY(-6px) rotate(0); box-shadow: 8px 10px 0 var(--ink); }
+.who-card[aria-pressed="true"] .pick { visibility: hidden; }
+.offer { padding: 5rem clamp(1.2rem, 6vw, 6rem); background: var(--cream); scroll-margin-top: 4rem; }
+.offer h2, .offer-hint, .offer-all { text-align: center; }
+.offer-hint { max-width: 32em; margin: 0 auto 2.4rem; font-size: 1rem; }
+.offer-list { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 1.8rem; align-items: start; }
+.offer-card {
+  background: #fff9f4;
+  border: 2px solid var(--ink);
+  border-radius: 28px;
+  padding: 1.8rem 1.8rem 1.2rem;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+.offer-card[hidden] { display: none; }
+.offer-card h3 { margin-top: .4rem; }
+.offer-card .tagline { font-size: 1.05rem; margin-bottom: .6em; }
+.offer-card p { margin: 0 0 .9em; }
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.chip { font-family: var(--hand); font-weight: 600; font-size: .78rem; background: var(--mint); border-radius: 999px; padding: .1em .7em; }
+.offer-all { margin: 2.4rem 0 0; }
+@media (max-width: 560px) { .offer-list { grid-template-columns: 1fr; } }

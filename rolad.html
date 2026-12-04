@@ -59,46 +59,88 @@
 
     <div class="inner">
       <h2>Kinek keresel segítséget?</h2>
-      <div class="who">
-        <article class="who-card">
+      <div class="who" role="group" aria-label="Kinek keresel segítséget?">
+        <a class="who-card" href="#baba" data-group="baba" aria-pressed="false">
           <img src="img/rolad/baba.svg" alt="" width="200" height="320">
           <h3>Baba</h3>
-          <p class="hand">Neked ajánlom:</p>
-          <ul>
-            <li><a href="index.html#legkisebbek">A legkisebbek támogatása</a></li>
-          </ul>
-        </article>
-        <article class="who-card">
+          <span class="hand pick">Mutasd →</span>
+        </a>
+        <a class="who-card" href="#gyerek" data-group="gyerek" aria-pressed="false">
           <img src="img/rolad/gyerek.svg" alt="" width="200" height="320">
           <h3>Gyerek</h3>
-          <p class="hand">Neked ajánlom:</p>
-          <ul>
-            <li><a href="index.html#legkisebbek">A legkisebbek támogatása</a></li>
-            <li><a href="index.html#mozgasterapia">Aktív mozgásterápia</a></li>
-          </ul>
-        </article>
-        <article class="who-card">
+          <span class="hand pick">Mutasd →</span>
+        </a>
+        <a class="who-card" href="#felnott" data-group="felnott" aria-pressed="false">
           <img src="img/rolad/felnott.svg" alt="" width="200" height="320">
           <h3>Felnőtt</h3>
-          <p class="hand">Neked ajánlom:</p>
-          <ul>
-            <li><a href="index.html#kezelesek">Manuális és kötőszöveti kezelések</a></li>
-            <li><a href="index.html#mozgasterapia">Aktív mozgásterápia</a></li>
-            <li><a href="index.html#idegrendszer">Idegrendszeri hangolás és stresszkezelés</a></li>
-          </ul>
-        </article>
-        <article class="who-card">
+          <span class="hand pick">Mutasd →</span>
+        </a>
+        <a class="who-card" href="#idosebb" data-group="idosebb" aria-pressed="false">
           <img src="img/rolad/idosebb.svg" alt="" width="200" height="320">
           <h3>Idősebb felnőtt</h3>
-          <p class="hand">Neked ajánlom:</p>
-          <ul>
-            <li><a href="index.html#mozgasterapia">Aktív mozgásterápia</a></li>
-            <li><a href="index.html#kezelesek">Manuális és kötőszöveti kezelések</a></li>
-            <li><a href="index.html#idegrendszer">Idegrendszeri hangolás és stresszkezelés</a></li>
-          </ul>
-        </article>
+          <span class="hand pick">Mutasd →</span>
+        </a>
       </div>
     </div>
+  </section>
+
+  <!-- ============ SZOLGÁLTATÁSOK CSOPORTONKÉNT ============
+       Melyik szolgáltatás kinek jelenik meg: a data-for attribútum (baba, gyerek, felnott, idosebb). -->
+  <section id="ajanlat" class="offer">
+    <h2 id="offer-title">Összes szolgáltatás</h2>
+    <p class="offer-hint hand">Válaszd ki fent, kinek keresel segítséget, és csak a neki szóló szolgáltatásokat mutatom.</p>
+    <div class="offer-list">
+      <article class="offer-card" id="rehab" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Felnőtt Rehabilitáció és Elite Sportrehab</h3>
+        <p class="hand tagline">A fájdalommentes hétköznapoktól a bajnoki formáig.</p>
+        <p>Manuális technikák (FDM), modern fizikoterápia és funkcionális tréning kombinációjával gyorsan oldom a beszűkült mozgástartományt.</p>
+        <p><strong>A hétköznapi hősöknek:</strong> Gyors és tartós segítség az állandó irodai hát- és derékfájás ellen. Pácienseim többsége már az első alkalom után arról számol be, hogy újra fájdalom nélkül, szabadon tud mozogni.</p>
+        <p><strong>Az élsportolóknak:</strong> Válogatott strandröplabda és vízilabda játékosok, valamint HFL bajnok amerikai futballisták rehabilitációját és sérülésmegelőzését vezetem. Ugyanezzel a prémium, profi fókusszal várlak téged is.</p>
+      </article>
+      <article class="offer-card" id="baba-fdm" data-for="baba">
+        <div class="chips"><span class="chip">Baba</span></div>
+        <h3>Baba FDM és Kora Gyermekkori Támogatás</h3>
+        <p class="hand tagline">Gyengéd, mély szöveti lazítás csecsemőknek.</p>
+        <p>A szülés és a méhen belüli fekvés során kialakult kötőszöveti feszességeket oldom fel egy nagyon finom manuális technikával.</p>
+        <p><strong>Azonnali megkönnyebbülés:</strong> A visszajelzések alapján a legtöbb babánál már aznap este látványos a változás. A pici teste teljesen ellazul, végre mélyen és nyugodtan alszik, megszűnik a hason fekvésnél tapasztalt feszítés vagy sírás, és szárnyra kap a mozgásfejlődés. Tartási asszimmetriák és hasfájós feszességek esetén is zseniális megoldás.</p>
+      </article>
+      <article class="offer-card" id="logopedia" data-for="gyerek">
+        <div class="chips"><span class="chip">Gyerek</span></div>
+        <h3>Logopédiai problémák mozgásszervi támogatása</h3>
+        <p class="hand tagline">Nyelvlökéses nyelés és artikulációs zavarok kezelése FDM-mel és mozgással.</p>
+        <p>A rágóizmok, a nyelv és a nyak kötőszöveti letapadásai, valamint a hanyag tartás közvetlenül akadályozhatják a tiszta beszédet és a helyes nyelést.</p>
+        <p>Manuális technikával (FDM) feloldom a száj- és nyakkörüli feszességeket, a célzott mozgásfejlesztéssel pedig stabilizálom a tartást. Ez a kombináció látványosan felgyorsítja és tartóssá teszi a logopédiai fejlesztés vagy a fogszabályozás sikerét.</p>
+      </article>
+      <article class="offer-card" id="mozgasfejlesztes" data-for="gyerek">
+        <div class="chips"><span class="chip">Gyerek</span></div>
+        <h3>Komplex Gyermek Mozgásfejlesztés</h3>
+        <p class="hand tagline">Idegrendszeri érettség és magabiztosság játékba csomagolva.</p>
+        <p>Feltérképezem a gyermek mozgásszervi állapotát, majd színes, izgalmas mozgásos pályákon, tiszta játékból fejlesztem a koordinációt és az egyensúlyt.</p>
+        <p><strong>Látványos javulás az ovisoknál:</strong> A szülők és pedagógusok szinte azonnali pozitív változásokról számolnak be. A gyerkőcök mozgása koordináltabbá válik, csökken a csetlés-botlás, és ami a legcsodálatosabb: a mozgásos alapok rendezésével látványosan javul a figyelmük, a koncentrációjuk és a feladattartásuk is az oviban.</p>
+      </article>
+      <article class="offer-card" id="kismama" data-for="felnott">
+        <div class="chips"><span class="chip">Felnőtt</span></div>
+        <h3>Kismama Tréning</h3>
+        <p class="hand tagline">Biztonságos mozgás a babavárás alatt és után.</p>
+        <p>A terhesség komoly fizikai kihívás a női test számára.</p>
+        <p>Személyre szabott, kíméletes gyakorlatokkal és tanácsadással segítek megelőzni vagy megszüntetni a tipikus várandóssági panaszokat (derék-, hát- és medencefájdalom), felkészíteni a testet a szülésre, majd támogatni a szülés utáni biztonságos és gyors regenerációt.</p>
+      </article>
+      <article class="offer-card" id="szules-utan" data-for="felnott">
+        <div class="chips"><span class="chip">Felnőtt</span></div>
+        <h3>Szülés utáni regeneráció</h3>
+        <p class="hand tagline">Visszatérés a magabiztos mozgáshoz a szülés után.</p>
+        <p>A várandósság és a szülés alaposan igénybe veszi a női testet. Célzott, biztonságos mozgásprogrammal és manuális technikákkal segítek visszaállítani a törzs és a medence egyensúlyát.</p>
+        <p>Hatékonyan kezeli a szülés utáni derék-, hát- és medencefájdalmakat, valamint segít a szétnyílt hasizom (rectus diastasis) helyreállításában. Császármetszés esetén kiemelt figyelmet fordítunk a heg állapotának vizsgálatára, és a letapadások megelőzése, a szövetek rugalmasságának visszaállítása érdekében célzott manuális hegkezelést végzünk.</p>
+      </article>
+      <article class="offer-card" id="tartas" data-for="gyerek felnott idosebb">
+        <div class="chips"><span class="chip">Gyerek</span><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Hanyag tartás, ülőmunka miatti feszültségek és gerincbántalmak</h3>
+        <p>A rengeteg ülés, a monitor előtti görnyedés vagy a hirtelen növekedés kamaszkorban mind a tartásért felelős izmok felborulásához vezet. Az előretolt fejtartás, a beragadt vállak és a fokozott ágyéki görbület (pucsító tartás) idővel krónikus nyak-, hát- és derékfájdalmakat, sőt, akár porckorong problémákat is okozhatnak.</p>
+        <p>Nem csupán izmokat erősítünk. A tartásjavítás során FDM-mel oldjuk a beragadt kötőszöveti blokkokat (hogy a test egyáltalán képes legyen kiegyenesedni), neuro-gyakorlatokkal frissítjük az agy testtudatát, és funkcionális mozgással stabilizáljuk a gerincet, hogy a helyes tartás ne egy folyamatos küzdelem, hanem természetes alapállapot legyen.</p>
+      </article>
+    </div>
+    <p class="offer-all"><a class="link" href="#ajanlat" data-group="">Összes szolgáltatás mutatása</a></p>
   </section>
 
   <section class="quote">
@@ -111,5 +153,33 @@
   </footer>
 
   <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script>
+    (function () {
+      var names = { baba: 'Babáknak', gyerek: 'Gyerekeknek', felnott: 'Felnőtteknek', idosebb: 'Idősebb felnőtteknek' };
+      var cards = document.querySelectorAll('.who-card');
+      var items = document.querySelectorAll('.offer-card');
+      var title = document.getElementById('offer-title');
+      var all = document.querySelector('.offer-all');
+      var hint = document.querySelector('.offer-hint');
+      function show(g, scroll) {
+        if (!names[g]) g = '';
+        cards.forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.group === g ? 'true' : 'false'); });
+        items.forEach(function (it) { it.hidden = g && it.dataset.for.split(' ').indexOf(g) < 0; });
+        title.textContent = g ? names[g] : 'Összes szolgáltatás';
+        all.hidden = !g;
+        hint.hidden = !!g;
+        if (scroll) document.getElementById('ajanlat').scrollIntoView({ behavior: 'smooth' });
+      }
+      document.querySelectorAll('[data-group]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          var g = a.dataset.group;
+          history.replaceState(null, '', g ? '#' + g : location.pathname);
+          show(g, true);
+        });
+      });
+      show(location.hash.slice(1), !!names[location.hash.slice(1)]);
+    })();
+  </script>
 </body>
 </html>
