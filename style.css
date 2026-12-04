@@ -219,3 +219,76 @@ footer p { margin: 0; }
   html { scroll-behavior: auto; }
   .btn, .card { transition: none; }
 }
+
+/* ================= Rólam aloldal ================= */
+.nav nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+.page-head {
+  background: var(--sand);
+  text-align: center;
+  padding: 4.5rem 1.5rem 3.5rem;
+  background-image: repeating-conic-gradient(var(--pink) 0 25%, transparent 0 50%);
+  background-size: 48px 48px;
+  background-repeat: repeat-x;
+  background-position: bottom left;
+}
+.page-head h1 { margin: 0 0 1.4rem; }
+.about-long .about-grid { align-items: start; }
+.about-long .cloud { top: auto; bottom: 24px; right: 3%; width: 170px; }
+.about-long .photo { position: sticky; top: 6rem; }
+.prose p { margin: 0 0 1.2em; }
+.prose .intro { font-size: 1.25rem; line-height: 1.6; }
+
+.brios {
+  position: relative; overflow: hidden;
+  background: var(--sand);
+  padding: 5rem clamp(1.2rem, 6vw, 6rem);
+}
+.brios-card {
+  position: relative;
+  max-width: 760px; margin: 0 auto;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 32px;
+  padding: 2.4rem clamp(1.4rem, 5vw, 3rem);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+.brios-card p:last-child { margin: 0; }
+
+.quote .btn { margin-top: 1rem; }
+.quote .serif { max-width: 34em; line-height: 1.5; }
+
+.quals {
+  padding: 6rem clamp(1.2rem, 6vw, 6rem);
+  background: repeating-conic-gradient(var(--mint) 0 25%, var(--cream) 0 50%) 0 0 / 90px 90px;
+}
+.quals-card {
+  max-width: 1000px; margin: 0 auto;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 32px;
+  padding: 3rem clamp(1.4rem, 5vw, 3.4rem);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+.quals-card h2 { text-align: center; }
+.quals ul { list-style: none; padding: 0; margin: 0; columns: 2 340px; column-gap: 3rem; }
+.quals li {
+  break-inside: avoid;
+  position: relative;
+  padding: 0 0 .9rem 1.8rem;
+  line-height: 1.45;
+}
+.quals li::before {
+  content: ""; position: absolute; left: 0; top: .35em;
+  width: .8em; height: .8em; border-radius: 50%;
+  background: var(--mint); border: 2px solid var(--ink);
+}
+.quals li span { display: block; font-style: italic; font-size: .88em; opacity: .75; }
+.tag {
+  font-family: var(--hand); font-style: normal; font-weight: 700; font-size: .75rem;
+  background: var(--pink); padding: .1em .6em; border-radius: 999px; letter-spacing: .04em;
+}
+
+@media (max-width: 760px) {
+  .about-long .photo { position: static; }
+  .brios .paws svg { left: var(--x); }
+}
