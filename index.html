@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- HELYŐRZŐ: írd át a címet és a leírást -->
+  <title>Mari – Fizioterápia</title>
+  <meta name="description" content="Fizioterápia babáknak és felnőtteknek: baba FDM terápia, mozgásterápia, személyre szabott szakmai támogatás.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Rejtett SVG minták (mancsnyom, felhő) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="paw" viewBox="0 0 64 64">
+        <ellipse cx="32" cy="42" rx="14" ry="12"/>
+        <ellipse cx="14" cy="26" rx="6" ry="8" transform="rotate(-20 14 26)"/>
+        <ellipse cx="25" cy="15" rx="6" ry="8" transform="rotate(-6 25 15)"/>
+        <ellipse cx="39" cy="15" rx="6" ry="8" transform="rotate(6 39 15)"/>
+        <ellipse cx="50" cy="26" rx="6" ry="8" transform="rotate(20 50 26)"/>
+      </symbol>
+      <filter id="wavy" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="2" seed="7"/>
+        <feDisplacementMap in="SourceGraphic" scale="140"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <a class="brand" href="#">Mari <span>fizioterápia</span></a>
+    <nav>
+      <a href="#rolam">Rólam</a>
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#menete">Menete</a>
+      <a class="btn btn-small" href="#kapcsolat">Időpont</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="paws" aria-hidden="true">
+      <svg style="--x:56%;--y:8%;--r:-20deg"><use href="#paw"/></svg>
+      <svg style="--x:62%;--y:20%;--r:-10deg"><use href="#paw"/></svg>
+      <svg style="--x:55%;--y:33%;--r:-25deg"><use href="#paw"/></svg>
+      <svg style="--x:63%;--y:46%;--r:-5deg"><use href="#paw"/></svg>
+      <svg style="--x:57%;--y:60%;--r:-30deg"><use href="#paw"/></svg>
+      <svg style="--x:64%;--y:74%;--r:-12deg"><use href="#paw"/></svg>
+      <svg style="--x:58%;--y:88%;--r:-22deg"><use href="#paw"/></svg>
+    </div>
+    <div class="checker-arc" aria-hidden="true"></div>
+
+    <div class="hero-text">
+      <p class="hand tilt">Szia, Mari vagyok!</p>
+      <h1>Fizioterápia babáknak, <em>gyerekeknek</em> és felnőtteknek</h1>
+      <p class="lead ph">Rövid bemutatkozó mondat: kinek segítesz és miben. Pl. „Segítek, hogy a babád és te is jól érezzétek magatokat a testetekben.”</p>
+      <div class="cta">
+        <a class="btn" href="#kapcsolat">Időpontot kérek</a>
+        <a class="link" href="#szolgaltatasok">Mivel foglalkozom? →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RÓLAM ============ -->
+  <section id="rolam" class="about">
+    <svg class="cloud" viewBox="0 0 260 170" aria-hidden="true">
+      <path d="M40 150c-25 0-40-18-36-40 3-18 19-28 34-26-2-26 18-46 43-44 9-24 37-36 60-26 16-18 46-18 62 2 22-4 44 12 46 36 14 6 10 98-10 98z"/>
+    </svg>
+    <div class="about-grid">
+      <div class="photo ph-box">
+        <span>Ide jön egy fotó Mariról</span>
+      </div>
+      <div>
+        <h2>Rólam</h2>
+        <p class="hand big">Így zajlik nálunk a szakmai támogatás!</p>
+        <p class="ph">Néhány mondat Mari szakmai hátteréről: végzettség, hány éve dolgozik fizioterapeutaként, milyen képzéseket végzett (pl. FDM, babaterápia), és miért szereti ezt a munkát.</p>
+        <p class="ph">Egy személyesebb bekezdés: mi a fontos számára a kezelések során, hogyan bánik a babákkal és a szülőkkel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SZOLGÁLTATÁSOK ============ -->
+  <section id="szolgaltatasok" class="services">
+    <svg class="wavy-bg" aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <pattern id="check" width="160" height="160" patternUnits="userSpaceOnUse">
+          <rect width="160" height="160" fill="#f1e6dd"/>
+          <rect width="80" height="80" fill="#bfe0d8"/>
+          <rect x="80" y="80" width="80" height="80" fill="#bfe0d8"/>
+        </pattern>
+      </defs>
+      <rect x="-10%" y="-10%" width="120%" height="120%" fill="url(#check)" filter="url(#wavy)"/>
+    </svg>
+
+    <div class="inner">
+      <h2>Mivel foglalkozom?</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Baba FDM terápia</h3>
+          <p class="hand">És miért nem csak „kezelés”?</p>
+          <p class="ph">Rövid leírás: mi az FDM terápia, milyen panaszok esetén segíthet a babáknak (pl. hasfájás, nyugtalanság, aszimmetria), és mire számíthatnak a szülők.</p>
+        </article>
+        <article class="card">
+          <h3>Vagus ideg terápia</h3>
+          <p class="hand">Az agytól egészen a belső szervekig fut.</p>
+          <p class="ph">Rövid leírás: mit csinál a vagus (bolygó) ideg, és hogyan segíthet a kezelés a stressz, az emésztés vagy az alvás terén.</p>
+        </article>
+        <article class="card">
+          <h3>Felnőtt fizioterápia</h3>
+          <p class="hand">Amikor megmutatod, hol fáj…</p>
+          <p class="ph">Rövid leírás: hát- és derékfájás, sportsérülések, rehabilitáció, várandósság alatti és utáni panaszok – amit Mari kínál.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IDÉZET ============ -->
+  <section class="quote">
+    <p class="hand">Amikor megmutatod, hol fáj…</p>
+    <p class="serif">többet mondasz, mint gondolnád.</p>
+  </section>
+
+  <!-- ============ MENETE ============ -->
+  <section id="menete" class="steps">
+    <h2>Hogyan zajlik egy alkalom?</h2>
+    <ol>
+      <li>
+        <span class="num">1</span>
+        <h3>Beszélgetés</h3>
+        <p class="ph">Megbeszéljük a panaszokat, az előzményeket és a célokat.</p>
+      </li>
+      <li>
+        <span class="num">2</span>
+        <h3>Felmérés</h3>
+        <p class="ph">Átnézem a mozgást, a testtartást, és megkeresem, honnan ered a probléma.</p>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <h3>Kezelés</h3>
+        <p class="ph">Kíméletes, személyre szabott kezelés, a babához vagy hozzád igazítva.</p>
+      </li>
+      <li>
+        <span class="num">4</span>
+        <h3>Otthoni feladatok</h3>
+        <p class="ph">Egyszerű gyakorlatok és tippek, hogy otthon is folytatni tudjátok.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ KAPCSOLAT ============ -->
+  <section id="kapcsolat" class="contact">
+    <div class="contact-card">
+      <h2>Kérj időpontot!</h2>
+      <p class="hand">Szívesen segítek, írj bátran.</p>
+      <ul>
+        <li><strong>Telefon:</strong> <span class="ph">+36 30 000 0000</span></li>
+        <li><strong>E-mail:</strong> <span class="ph">mari@pelda.hu</span></li>
+        <li><strong>Cím:</strong> <span class="ph">1234 Város, Példa utca 1.</span></li>
+        <li><strong>Instagram:</strong> <span class="ph">@mari.fizio</span></li>
+      </ul>
+      <a class="btn ph-link" href="#">Időpontfoglalás</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="y">2026</span> Mari – Fizioterápia</p>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
