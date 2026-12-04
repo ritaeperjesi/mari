@@ -339,8 +339,8 @@ footer p { margin: 0; }
 .card:target { outline: 4px solid var(--pink-deep); outline-offset: 6px; }
 .card { scroll-margin-top: 6rem; }
 
-@media (max-width: 1000px) { .who { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .who { grid-template-columns: 1fr; } .who-card img { max-width: 120px; } }
+@media (max-width: 1000px) { .who { gap: 1rem; } .who-card { padding: 1.2rem .8rem 1.4rem; } .who-card h3 { font-size: 1.25rem; } }
+@media (max-width: 720px) { .who { grid-template-columns: repeat(2, 1fr); } .who-card img { max-width: 110px; } }
 
 /* Rólad: kiválasztó + szolgáltatások */
 a.who-card { display: block; text-decoration: none; color: inherit; cursor: pointer; }
