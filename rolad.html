@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rólad – Eperjesi Mariann – gyógytorna</title>
+  <meta name="description" content="Miben tudok segíteni neked? Válaszd ki, kinek keresel segítséget: baba, gyerek, felnőtt vagy idősebb felnőtt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="wavy" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="2" seed="7"/>
+        <feDisplacementMap in="SourceGraphic" scale="140"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <a class="brand" href="index.html">Eperjesi Mariann <span>gyógytorna</span></a>
+    <nav>
+      <a href="rolam.html">Rólam</a>
+      <a href="rolad.html" aria-current="page">Rólad</a>
+      <a href="index.html#szolgaltatasok">Szolgáltatások</a>
+      <a href="index.html#menete">Menete</a>
+      <a class="btn btn-small" href="index.html#kapcsolat">Időpont</a>
+    </nav>
+  </header>
+
+  <!-- ============ FEJLÉC ============ -->
+  <section class="page-head">
+    <h1>Miben tudok segíteni neked?</h1>
+    <p class="hand subtitle center">Gyors változások, tartós eredmények – a legkisebb léptektől a legnagyobb sporteredményekig</p>
+  </section>
+
+  <section class="rolad-intro">
+    <p>Holisztikus szemléletű szakemberként az a célom, hogy a lehető leggyorsabban és leghatékonyabban találjuk meg a testi-lelki elakadások gyökerét. Akár a mindennapi fájdalmakkal küzdesz, akár a gyermeked fejlődését támogatnád, nálam a legjobb kezekben vagytok.</p>
+  </section>
+
+  <!-- ============ VÁLASZTÓ ============
+       A figurák a img/rolad/ mappában vannak (baba.svg, gyerek.svg, felnott.svg, idosebb.svg).
+       Ha elkészülnek a végleges rajzok, elég ugyanazzal a névvel lecserélni a fájlokat. -->
+  <section class="services rolad-pick">
+    <svg class="wavy-bg" aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <pattern id="check" width="160" height="160" patternUnits="userSpaceOnUse">
+          <rect width="160" height="160" fill="#f1e6dd"/>
+          <rect width="80" height="80" fill="#bfe0d8"/>
+          <rect x="80" y="80" width="80" height="80" fill="#bfe0d8"/>
+        </pattern>
+      </defs>
+      <rect x="-10%" y="-10%" width="120%" height="120%" fill="url(#check)" filter="url(#wavy)"/>
+    </svg>
+
+    <div class="inner">
+      <h2>Kinek keresel segítséget?</h2>
+      <div class="who">
+        <article class="who-card">
+          <img src="img/rolad/baba.svg" alt="" width="200" height="320">
+          <h3>Baba</h3>
+          <p class="hand">Neked ajánlom:</p>
+          <ul>
+            <li><a href="index.html#legkisebbek">A legkisebbek támogatása</a></li>
+          </ul>
+        </article>
+        <article class="who-card">
+          <img src="img/rolad/gyerek.svg" alt="" width="200" height="320">
+          <h3>Gyerek</h3>
+          <p class="hand">Neked ajánlom:</p>
+          <ul>
+            <li><a href="index.html#legkisebbek">A legkisebbek támogatása</a></li>
+            <li><a href="index.html#mozgasterapia">Aktív mozgásterápia</a></li>
+          </ul>
+        </article>
+        <article class="who-card">
+          <img src="img/rolad/felnott.svg" alt="" width="200" height="320">
+          <h3>Felnőtt</h3>
+          <p class="hand">Neked ajánlom:</p>
+          <ul>
+            <li><a href="index.html#kezelesek">Manuális és kötőszöveti kezelések</a></li>
+            <li><a href="index.html#mozgasterapia">Aktív mozgásterápia</a></li>
+            <li><a href="index.html#idegrendszer">Idegrendszeri hangolás és stresszkezelés</a></li>
+          </ul>
+        </article>
+        <article class="who-card">
+          <img src="img/rolad/idosebb.svg" alt="" width="200" height="320">
+          <h3>Idősebb felnőtt</h3>
+          <p class="hand">Neked ajánlom:</p>
+          <ul>
+            <li><a href="index.html#mozgasterapia">Aktív mozgásterápia</a></li>
+            <li><a href="index.html#kezelesek">Manuális és kötőszöveti kezelések</a></li>
+            <li><a href="index.html#idegrendszer">Idegrendszeri hangolás és stresszkezelés</a></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <p class="serif">Nem találod, amit keresel? Írj bátran, és együtt kitaláljuk!</p>
+    <a class="btn" href="index.html#kapcsolat">Időpontot kérek</a>
+  </section>
+
+  <footer>
+    <p>© <span id="y">2026</span> Eperjesi Mariann – gyógytorna</p>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="Felnőtt figura">
+  <g stroke="#1d1b19" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="100" cy="78" r="56"/>
+    <path d="M80 150c-14 20-18 60-12 86 10 8 52 8 62 0 6-26 2-66-12-86"/>
+    <path d="M118 160c16-8 30-24 38-46"/>
+    <path d="M78 240v44c-6 2-14 4-16 8"/>
+    <path d="M120 240v44c6 2 14 4 16 8"/>
+  </g>
+  <g fill="#1d1b19"><ellipse cx="80" cy="62" rx="6" ry="8"/><ellipse cx="116" cy="58" rx="6" ry="8"/></g>
+  <path d="M90 92q8 10 18 0" stroke="#1d1b19" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

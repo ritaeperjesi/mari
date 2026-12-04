@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320" role="img" aria-label="Gyerek figura">
+  <g stroke="#1d1b19" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="100" cy="128" r="50"/>
+    <path d="M94 78c-2-14 8-22 16-16"/>
+    <path d="M82 192c-10 14-12 40-8 58 8 6 44 6 52 0 4-18 2-44-8-58"/>
+    <path d="M80 204c-18-10-30-28-36-46"/>
+    <path d="M120 204c18-10 30-28 36-46"/>
+    <path d="M84 254v30c-6 2-12 4-14 8"/>
+    <path d="M116 254v30c6 2 12 4 14 8"/>
+  </g>
+  <g fill="#1d1b19"><ellipse cx="82" cy="118" rx="6" ry="7.5"/><ellipse cx="116" cy="114" rx="6" ry="7.5"/></g>
+  <path d="M86 140q14 16 28 0" stroke="#1d1b19" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
