@@ -1,17 +1,20 @@
-/* Próba: Roboto Slab (címek; az Arvo-hoz hasonló, de van benne ő/ű) + Lato (szövegtörzs) */
+/* Próba: Montserrat (vastag címek) + Karla (szövegtörzs) */
 :root {
-  --serif: "Lato", system-ui, sans-serif;
-  --head: "Roboto Slab", Georgia, serif;
-  --hand: "Roboto Slab", Georgia, serif;
+  --serif: "Karla", system-ui, sans-serif;
+  --head: "Montserrat", system-ui, sans-serif;
+  --hand: "Montserrat", system-ui, sans-serif;
 }
-h1, h2, h3, .brand { font-family: var(--head); font-weight: 700; letter-spacing: 0; }
-h1 { line-height: 1.1; }
-h1 em { font-style: normal; font-weight: 400; }
-h3 { font-weight: 700; font-size: 1.3rem; }
-.brand span { font-family: var(--head); font-weight: 400; }
-.hand { font-family: var(--hand); font-weight: 700; letter-spacing: .01em; }
-.btn, .link, .num, .chip, .pick { font-family: var(--serif); font-weight: 900; letter-spacing: .03em; }
-.quote .serif { font-family: var(--head); font-weight: 400; }
+body { font-size: 18px; }
+h1, h2, h3, .brand { font-family: var(--head); font-weight: 900; letter-spacing: -.01em; }
+h1 { line-height: 1.05; }
+h1 em { font-style: normal; font-weight: 500; }
+h2 { font-weight: 800; }
+h3 { font-weight: 800; font-size: 1.25rem; }
+.brand { font-weight: 800; }
+.brand span { font-family: var(--serif); font-weight: 400; font-style: italic; }
+.hand { font-family: var(--hand); font-weight: 800; letter-spacing: 0; }
+.btn, .link, .num, .chip, .pick { font-family: var(--head); font-weight: 800; letter-spacing: .01em; }
+.quote .serif { font-family: var(--serif); font-weight: 400; }
 .photo span { font-family: var(--serif); font-weight: 700; }
 .preview-bar { background: var(--ink); color: var(--cream); text-align: center; font-size: .9rem; padding: .5rem 1rem; font-family: var(--serif); }
 .preview-bar a { color: var(--mint); }
