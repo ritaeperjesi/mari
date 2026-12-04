@@ -10,8 +10,9 @@
   --mint: #BAE0DA;       /* Mint */
   --sand-dark: #CA8E82;  /* lábléc: Pink */
   --paper: #FBF6F1;      /* kártyák háttere: világosított Vanilla */
-  --serif: "Playfair Display", Georgia, serif;
-  --hand: "Mali", "Comic Sans MS", cursive;
+  --serif: "Karla", system-ui, sans-serif;
+  --head: "Montserrat", system-ui, sans-serif;
+  --hand: "Montserrat", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -603,3 +604,18 @@ p.svc-meta { display: block; font-family: var(--hand); font-size: .9rem; }
 .link:hover, .addr a:hover, .contact-links a:hover, .pin-list a:hover, .footnotes a:hover { color: var(--copper); border-color: var(--copper); }
 .photo.has-img { border: 2px solid var(--ink); overflow: hidden; background: var(--pink); box-shadow: 6px 6px 0 var(--ink); }
 .photo.has-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+
+/* Betűtípusok: Montserrat (címek, kiemelések, gombok) + Karla (szöveg, menü) */
+body { font-size: 18px; }
+h1, h2, h3, .brand { font-family: var(--head); font-weight: 800; letter-spacing: 0; }
+h1, h2 { text-transform: uppercase; }
+h1 { line-height: 1.05; }
+h1 em { font-style: normal; color: var(--copper); }
+h3 { font-size: 1.25rem; }
+.brand span { font-family: var(--serif); font-weight: 400; font-style: italic; }
+.hero .subtitle { font-family: var(--serif); font-weight: 500; letter-spacing: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); }
+.btn, .link, .num, .chip, .pick { font-family: var(--head); font-weight: 800; letter-spacing: .01em; }
+.quote .serif { font-family: var(--serif); font-weight: 400; }
+.photo span { font-family: var(--serif); font-weight: 700; }
+.hand { font-family: var(--hand); font-weight: 700; letter-spacing: 0; }
+.nav nav a:not(.btn) { font-family: var(--serif); }
