@@ -253,6 +253,17 @@ footer p { margin: 0; }
   box-shadow: 8px 8px 0 var(--ink);
 }
 .brios-card p:last-child { margin: 0; }
+.brios-card { max-width: 1000px; display: grid; grid-template-columns: 300px 1fr; gap: 2.4rem; align-items: center; }
+.brios-photo {
+  align-self: stretch;
+  min-height: 320px;
+  background: var(--mint);
+  border-radius: 160px 160px 20px 20px;
+  border: 2px solid var(--ink);
+  overflow: hidden;
+  display: flex; align-items: flex-end;
+}
+.brios-photo img { display: block; width: 112%; height: auto; max-width: none; }
 
 .quote .btn { margin-top: 1rem; }
 .quote .serif { max-width: 34em; line-height: 1.5; }
@@ -290,5 +301,8 @@ footer p { margin: 0; }
 
 @media (max-width: 760px) {
   .about-long .photo { position: static; }
+  .about-long { padding-bottom: 9rem; }
   .brios .paws svg { left: var(--x); }
+  .brios-card { grid-template-columns: 1fr; }
+  .brios-photo { max-width: 280px; width: 100%; margin: 0 auto; min-height: 0; }
 }
