@@ -570,3 +570,28 @@ p.svc-meta { display: block; font-family: var(--hand); font-size: .9rem; }
 .gallery-4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 560px) { .gallery-4 { grid-template-columns: repeat(2, 1fr); } }
 .gallery-2 { grid-template-columns: repeat(2, 1fr); }
+
+/* Foglalás: heti beosztás */
+.schedule { padding: 1rem clamp(1rem, 5vw, 5rem) 4rem; }
+.schedule-inner { max-width: 1150px; margin: 0 auto; }
+.schedule h2 { text-align: center; }
+.week + .week { margin-top: 2.4rem; }
+.week-title { margin: 0 0 1rem; }
+.week-title .hand { display: inline-block; background: var(--mint); border: 2px solid var(--ink); border-radius: 999px; padding: .1em .9em; font-size: 1.3rem; transform: rotate(-2deg); }
+.week:nth-child(odd) .week-title .hand { background: var(--pink); }
+.week-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: .8rem; }
+.day { background: #fff9f4; border: 2px solid var(--ink); border-radius: 20px; padding: .9rem .8rem 1rem; box-shadow: 4px 4px 0 var(--ink); }
+.day h4 { margin: 0 0 .7rem; font-family: var(--hand); font-weight: 700; font-size: 1.05rem; text-align: center; letter-spacing: .04em; }
+.day ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+.slot { border-radius: 12px; padding: .5rem .6rem; display: flex; flex-direction: column; line-height: 1.3; }
+.slot-place { font-size: .92rem; }
+.slot-time { font-family: var(--hand); font-weight: 700; font-size: .95rem; }
+.slot-yogita { background: #d5e0dd; }
+.slot-pm { background: var(--mint); }
+.slot-mozgato { background: var(--pink); }
+.slot-cserepes { background: var(--sand); }
+@media (max-width: 860px) {
+  .week-grid { grid-template-columns: 1fr; gap: .6rem; }
+  .day { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; gap: .8rem; padding: .7rem .9rem; }
+  .day h4 { margin: 0; text-align: left; }
+}
