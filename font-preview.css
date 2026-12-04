@@ -1,18 +1,17 @@
-/* Próba: Montserrat (vastag címek) + Karla (szövegtörzs) */
+/* Próba: Montserrat (vastag, nagybetűs címek) + Karla (szövegtörzs) + Mali (kézírásos kiemelések, mint élesben) */
 :root {
   --serif: "Karla", system-ui, sans-serif;
   --head: "Montserrat", system-ui, sans-serif;
-  --hand: "Montserrat", system-ui, sans-serif;
+  --hand: "Mali", "Comic Sans MS", cursive;
 }
 body { font-size: 18px; }
-h1, h2, h3, .brand { font-family: var(--head); font-weight: 900; letter-spacing: -.01em; }
+h1, h2, h3, .brand { font-family: var(--head); font-weight: 800; letter-spacing: 0; }
+h1, h2 { text-transform: uppercase; }
 h1 { line-height: 1.05; }
-h1 em { font-style: normal; font-weight: 500; }
-h2 { font-weight: 800; }
-h3 { font-weight: 800; font-size: 1.25rem; }
-.brand { font-weight: 800; }
+h1 em { font-style: normal; color: var(--copper); }
+h3 { font-size: 1.25rem; }
 .brand span { font-family: var(--serif); font-weight: 400; font-style: italic; }
-.hand { font-family: var(--hand); font-weight: 800; letter-spacing: 0; }
+.hero .subtitle { font-family: var(--serif); font-weight: 500; letter-spacing: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); }
 .btn, .link, .num, .chip, .pick { font-family: var(--head); font-weight: 800; letter-spacing: .01em; }
 .quote .serif { font-family: var(--serif); font-weight: 400; }
 .photo span { font-family: var(--serif); font-weight: 700; }
