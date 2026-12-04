@@ -601,3 +601,5 @@ p.svc-meta { display: block; font-family: var(--hand); font-size: .9rem; }
 
 /* Copper kiemelés */
 .link:hover, .addr a:hover, .contact-links a:hover, .pin-list a:hover, .footnotes a:hover { color: var(--copper); border-color: var(--copper); }
+.photo.has-img { border: 2px solid var(--ink); overflow: hidden; background: var(--pink); box-shadow: 6px 6px 0 var(--ink); }
+.photo.has-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
