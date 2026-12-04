@@ -26,7 +26,7 @@
     <nav>
       <a href="rolam.html">Rólam</a>
       <a href="rolad.html" aria-current="page">Rólad</a>
-      <a href="index.html#szolgaltatasok">Szolgáltatások</a>
+      <a href="szolgaltatasok.html">Szolgáltatások</a>
       <a href="index.html#menete">Menete</a>
       <a href="arak.html">Árak</a>
       <a href="hol.html">Hol?</a>
@@ -179,6 +179,7 @@
         <p><strong>Hogyan segít a Gépi Nyirokmasszázs (Kompressziós terápia)?</strong> Hullámzó nyomással stimulálja a nyirok- és vénás keringést. Hatékonyan csökkenti a végtagok vizesedését, ödémáját, gyorsítja a sportolás utáni regenerációt (salakanyagok kiürülését), és támogatja a test általános méregtelenítését.</p>
       </article>
     </div>
+    <p class="more-link"><a class="btn" id="to-services" href="szolgaltatasok.html">Foglalható szolgáltatások és árak →</a></p>
     <p class="offer-all"><a class="link" href="#ajanlat" data-group="">Összes szolgáltatás mutatása</a></p>
   </section>
 
@@ -207,6 +208,7 @@
         title.textContent = g ? names[g] : 'Összes szolgáltatás';
         all.hidden = !g;
         hint.hidden = !!g;
+        var ts = document.getElementById('to-services'); if (ts) ts.href = 'szolgaltatasok.html' + (g ? '#' + g : '');
         if (scroll) document.getElementById('ajanlat').scrollIntoView({ behavior: 'smooth' });
       }
       document.querySelectorAll('[data-group]').forEach(function (a) {

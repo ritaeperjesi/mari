@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szolgáltatások – Eperjesi Mariann – gyógytorna</title>
+  <meta name="description" content="Foglalható szolgáltatások árakkal: állapotfelmérés, gyógytorna, sportrehab, felnőtt és baba FDM, mozgásfejlesztés, kismama torna, vagus terápia, ANM és még sok más.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="wavy" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.004 0.006" numOctaves="2" seed="7"/>
+        <feDisplacementMap in="SourceGraphic" scale="140"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <a class="brand" href="index.html">Eperjesi Mariann <span>gyógytorna</span></a>
+    <nav>
+      <a href="rolam.html">Rólam</a>
+      <a href="rolad.html">Rólad</a>
+      <a href="szolgaltatasok.html" aria-current="page">Szolgáltatások</a>
+      <a href="index.html#menete">Menete</a>
+      <a href="arak.html">Árak</a>
+      <a href="hol.html">Hol?</a>
+      <a href="gyik.html">GYIK</a>
+      <a class="btn btn-small" href="index.html#kapcsolat">Időpont</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <h1>Szolgáltatások</h1>
+  </section>
+
+  <!-- ============ VÁLASZTÓ ============
+       A figurák a img/rolad/ mappában vannak (baba.svg, gyerek.svg, felnott.svg, idosebb.svg).
+       Ha elkészülnek a végleges rajzok, elég ugyanazzal a névvel lecserélni a fájlokat. -->
+  <section class="services rolad-pick">
+    <svg class="wavy-bg" aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <pattern id="check" width="160" height="160" patternUnits="userSpaceOnUse">
+          <rect width="160" height="160" fill="#f1e6dd"/>
+          <rect width="80" height="80" fill="#bfe0d8"/>
+          <rect x="80" y="80" width="80" height="80" fill="#bfe0d8"/>
+        </pattern>
+      </defs>
+      <rect x="-10%" y="-10%" width="120%" height="120%" fill="url(#check)" filter="url(#wavy)"/>
+    </svg>
+
+    <div class="inner">
+      <h2>Kinek keresel segítséget?</h2>
+      <div class="who" role="group" aria-label="Kinek keresel segítséget?">
+        <a class="who-card" href="#baba" data-group="baba" aria-pressed="false">
+          <img src="img/rolad/baba.svg" alt="" width="200" height="320">
+          <h3>Baba</h3>
+          <span class="hand pick">Mutasd →</span>
+        </a>
+        <a class="who-card" href="#gyerek" data-group="gyerek" aria-pressed="false">
+          <img src="img/rolad/gyerek.svg" alt="" width="200" height="320">
+          <h3>Gyerek</h3>
+          <span class="hand pick">Mutasd →</span>
+        </a>
+        <a class="who-card" href="#felnott" data-group="felnott" aria-pressed="false">
+          <img src="img/rolad/felnott.svg" alt="" width="200" height="320">
+          <h3>Felnőtt</h3>
+          <span class="hand pick">Mutasd →</span>
+        </a>
+        <a class="who-card" href="#idosebb" data-group="idosebb" aria-pressed="false">
+          <img src="img/rolad/idosebb.svg" alt="" width="200" height="320">
+          <h3>Idősebb felnőtt</h3>
+          <span class="hand pick">Mutasd →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOGLALHATÓ SZOLGÁLTATÁSOK ============
+       Melyik szolgáltatás kinek jelenik meg: a data-for attribútum (baba, gyerek, felnott, idosebb).
+       Az árak az Árak oldal táblázatából jönnek: ha ott változik valami, itt is frissíteni kell. -->
+  <section id="ajanlat" class="offer">
+    <h2 id="offer-title">Összes szolgáltatás</h2>
+    <p class="offer-hint hand">Válaszd ki fent, kinek keresel segítséget, és csak a neki szóló szolgáltatásokat mutatom.</p>
+    <div class="offer-list">
+      <article class="offer-card" id="allapotfelmeres" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Komplex Funkcionális Állapotfelmérés</h3>
+        <p>Minden sikeres folyamat alapja egy alapos térkép. Ezen a 60 perces első találkozón részletesen átbeszéljük a kórtörténetedet, majd egy tetőtől talpig tartó mozgásszervi és funkcionális vizsgálat során feltérképezzük a tested aktuális állapotát, az aszimmetriákat és a rejtett szöveti feszültségeket. Ebből kiindulva építjük fel a teljesen személyre szabott tervedet.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>60 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">16.500 Ft<sup>*</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>mindhárom helyszínen elérhető</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="mozgastrening" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Egyéni Funkcionális Mozgástréning (Gyógytorna / Sportrehab)</h3>
+        <p>Legyen szó egy elhúzódó sérülés utáni visszatérésről, műtét utáni rehabilitációról vagy a mindennapi mozgásszervi panaszok megszüntetéséről, itt az aktív mozgásé a főszerep. A klasszikus gyógytorna alapjait ötvözzük a modern sportrehabilitációs és funkcionális tréning elemeivel, hogy a tested újra stabil, erős és teherbíró legyen.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">13.500 Ft<sup>*</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Mozgató Központ</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="felnott-fdm" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Fascia- és Kötőszöveti Mobilizáció (Felnőtt FDM)</h3>
+        <p>A Fascia Distortion Model (FDM) egy rendkívül hatékony, manuális technika, amely a testet behálózó kötőszöveti rendszer (fascia) letapadásait, torzulásait célozza meg. Ha krónikus fájdalmakkal, beszűkült mozgástartománnyal vagy makacs sportsérüléssel küzdesz, ezek a célzott fogások gyakran már az első alkalommal érezhető megkönnyebbülést és gyorsabb regenerációt hoznak.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">15.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Yogita stúdió</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="baba-fdm" data-for="baba gyerek">
+        <div class="chips"><span class="chip">Baba</span><span class="chip">Gyerek</span></div>
+        <h3>Baba/Gyermek FDM</h3>
+        <p>A babák mozgásfejlődését vagy mindennapi komfortérzetét gyakran olyan rejtett kötőszöveti feszültségek (fascia torzulások) nehezítik meg, amelyek például a méhen belüli fekvésből vagy a szülés során fellépő erőhatásokból erednek. A gyermek FDM egy rendkívül gyengéd, speciális manuális technika, amellyel közvetlenül ezeket a kötőszöveti letapadásokat oldom fel.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>45 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">13.000 Ft<sup>*</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>mindhárom helyszínen elérhető</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="kismama" data-for="felnott">
+        <div class="chips"><span class="chip">Felnőtt</span></div>
+        <h3>Kismama Tanácsadás &amp; Torna</h3>
+        <p>A babavárás időszaka csodálatos, de a test számára komoly fizikai kihívás. Ez a kifejezetten kismamáknak szóló tréning és tanácsadás segít biztonságosan megőrizni a fittségedet, megelőzni vagy kezelni a tipikus terhességi panaszokat (pl. derék- és hátfájás), és kíméletesen felkészíteni a testedet a szülésre, majd az azt követő regenerációra.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">13.500 Ft<sup>*</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Mozgató Központ</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="szules-utan" data-for="felnott">
+        <div class="chips"><span class="chip">Felnőtt</span></div>
+        <h3>Szülés Utáni Regenerációs Program</h3>
+        <p>Személyre szabott fizikai és mozgásszervi rehabilitáció újdonsült édesanyáknak, természetes szülés vagy császármetszés után. A program a meggyengült törzsizmok megerősítésére és a helyes testtartás visszaállítására fókuszál. Császáros szülés esetén az első lépések között alaposan megvizsgáljuk a műtéti heg állapotát (rugalmasság, letapadások, érzékenység), és a kapott kép alapján speciális manuális hegkezelést alkalmazunk, ami kulcsfontosságú a későbbi mozgásszervi panaszok megelőzésében.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">13.500 Ft<sup>*</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Mozgató Központ</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="vagus" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Vagus Terápia és Idegrendszeri Hangolás</h3>
+        <p>Egyedülálló, holisztikus szemléletű kezelés, amely a mentális jólét és a fizikai egészség összekapcsolódására épít. A terápia célja a túlterhelt, stresszes idegrendszer megnyugtatása a nervus vagus (bolygóideg) célzott aktiválásán keresztül. A foglalkozás során finom koponya-keresztcsonti (craniosacralis) fogásokat, célzott nyaki és fül környéki manuális stimulációt, valamint speciális légzés- és szemmozgásos gyakorlatokat alkalmazunk. Kiváló választás krónikus stressz, kiégés, alvászavarok, pánikszorongás, rágóízületi feszesség, vagy emésztési (pl. IBS) panaszok esetén a belső egyensúly és a mély relaxáció visszaállítására.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">17.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Yogita stúdió</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="gyermek-felmeres" data-for="baba gyerek">
+        <div class="chips"><span class="chip">Baba</span><span class="chip">Gyerek</span></div>
+        <h3>Komplex Mozgásfejlesztési Állapotfelmérés</h3>
+        <p>Minden gyermek egy egyedi csoda, aki a saját tempójában fedezi fel a világot. Ha szülőként bizonytalan vagy benne, hogy gyermeked mozgásfejlődése a megfelelő mederben zajlik-e, vagy konkrét panaszt, aszimmetriát észlelsz, ez a 60 perces komplex felmérés adja meg a pontos válaszokat. A találkozó célja, hogy feltérképezzük a gyerkőc mozgásszervi állapotát és idegrendszeri érettségét, miközben ő ebből csak egy izgalmas, játékos kötetlen foglalkozást érzékel.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>60 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">16.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Mozgató Központ</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="mozgasfejlesztes" data-for="gyerek">
+        <div class="chips"><span class="chip">Gyerek</span></div>
+        <h3>Játékfókuszú Komplex Mozgásfejlesztés</h3>
+        <p>A gyermekek számára a világ felfedezése és a tanulás a mozgáson, illetve a játékon keresztül valósul meg. Ez a foglalkozás nem egy klasszikus, monoton torna: itt a legmodernebb mozgásfejlesztő és rehabilitációs elveket ötvözöm színes, izgalmas és játékos feladatokkal. A cél az, hogy a gyerkőc észre sem véve, tiszta örömből fejlődjön, miközben célzottan erősítjük az idegrendszerét és a mozgáskoordinációját.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>45 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">9.500 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Mozgató Központ</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="logopedia" data-for="gyerek felnott">
+        <div class="chips"><span class="chip">Gyerek</span><span class="chip">Felnőtt</span></div>
+        <h3>Logopédiai Esetek Mozgásszervi Támogatása</h3>
+        <p>Speciális kiegészítő terápia gyermekeknek és felnőtteknek logopédiai kezelések (nyelvlökéses nyelés, pöszeség, artikulációs problémák) vagy fogszabályozás mellé. A kezelés során FDM manuálterápiával lazítom a nyak, a tarkó és az állkapocs letapadásait, miközben célzott mozgásfejlesztéssel korrigáljuk az előretolt fejtartást és ingereljük a beszédért felelős idegrendszeri pályákat.</p>
+        <p class="svc-meta ph">Időtartam, ár és helyszín: hamarosan</p>
+      </article>
+      <article class="offer-card" id="tartasjavitas" data-for="gyerek felnott idosebb">
+        <div class="chips"><span class="chip">Gyerek</span><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Komplex Tartásjavító és Gerincstabilizáló Program</h3>
+        <p>Személyre szabott, modern mozgásterápiás program gyermekeknek (iskolás kortól), fiataloknak és felnőtteknek egyaránt. A foglalkozás messze túlmutat a hagyományos gyógytornán: az egyéni állapotfelmérés után precíz manuális technikákkal (FDM) felszabadítjuk a mellkas és a nyak zsugorodott szöveteit, majd célzott mozgásfejlesztéssel és törzsizom-erősítéssel (core-stabilizáció) felépítjük a gerinc erős, funkcionális „tartóoszlopát”. Ideális irodai ülőmunkát végzőknek, tartáshibás kamaszoknak, valamint mindenkinek, aki szeretné megelőzni a gerinc idő előtti kopását és visszanyerni a magabiztos, energikus kiállását.</p>
+        <p class="svc-meta ph">Időtartam, ár és helyszín: hamarosan</p>
+      </article>
+      <article class="offer-card" id="mentalhigiene" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Mentálhigiénés és Önismereti Konzultáció</h3>
+        <p>Hiszem, hogy a testünk és a lelkünk egy elválaszthatatlan rendszert alkot. A krónikus mozgásszervi panaszok, a sportsérülésekből való felépülés, a kismamaság vagy a mindennapi stressz gyakran komoly lelki terhet is jelentenek. Mentálhigiénés szakemberként egy biztonságos, ítélkezésmentes térben támogatlak a belső elakadások feloldásában, ami a fizikai gyógyulásodnak is hatalmas lökést adhat.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">14.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Yogita stúdió</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="tape" data-for="gyerek felnott idosebb">
+        <div class="chips"><span class="chip">Gyerek</span><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Kinesio / Dynamic Tape</h3>
+        <p>A színes szalagok professzionális felhelyezése tökéletes kiegészítője a terápiáknak. Míg a klasszikus Kinesio Tape finoman megemeli a bőrt, segítve a keringést és csökkentve a fájdalmat, addig a biomechanikai Dynamic Tape aktívan, mint egy külső izom segít elnyelni a terhelést és támogatni a mozgást a sport vagy a mindennapok során.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>15 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">2.000 Ft<sup>*</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>mindhárom helyszínen elérhető</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="nyirok" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Gépi nyirokmasszázs (Kompressziós terápia)</h3>
+        <p>Kellemes, hullámmasszázson alapuló kezelés, amely hatékonyan serkenti a nyirok- és vénás keringést. Kiválóan alkalmazható ödémák csökkentésére, nehézláb-érzés ellen, valamint intenzív edzések utáni sportregeneráció felpörgetésére.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>15-40 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">7.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Yogita stúdió</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="lokeshullam" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Lökéshullám terápia</h3>
+        <p>Egy modern, nagy energiájú akusztikus hullámokkal dolgozó eljárás, amely hatékonyan bontja le a letapadásokat, serkenti a helyi vérkeringést és a sejtek regenerációját. Kiváló makacs sarokfájdalom, teniszkönyök vagy krónikus ízületi gyulladások esetén.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>15-40 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">7.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="gerinctorna" data-for="felnott idosebb">
+        <div class="chips"><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Csoportos Gerinctorna és Preventív Gyógytorna Nőknek</h3>
+        <p>Kifejezetten hölgyek számára felépített, kíméletes, de rendkívül hatékony csoportos foglalkozás, amely a gerincoszlop védelmére, a törzsizmok megerősítésére és a mobilitás megőrzésére fókuszál. Az órák során a klasszikus gyógytorna elemeit ötvözzük preventív mozgásmintákkal, nagy hangsúlyt fektetve a helyes testtartásra, az egyensúlyfejlesztésre és az ízületek kíméletes átmozgatására. Kiváló választás mindazoknak, akik szeretnének tenni a csontritkulás, a hátfájás és a merevség ellen, miközben egy motiváló, jó hangulatú női közösségben kapcsolódnak ki.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>45 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">2.000 Ft<sup>**</sup></dd></div>
+          <div><dt>Helyszín</dt><dd>Cserepesház</dd></div>
+        </dl>
+      </article>
+      <article class="offer-card" id="anm" data-for="gyerek felnott idosebb">
+        <div class="chips"><span class="chip">Gyerek</span><span class="chip">Felnőtt</span><span class="chip">Idősebb felnőtt</span></div>
+        <h3>Alkalmazott Neurocentrikus Mozgástréning (ANM)</h3>
+        <p>Modern, tudományos alapú mozgásterápia, amely a hagyományos biomechanikai szemlélet helyett a központi idegrendszer (az agy) működésére fókuszál. A kezelés során teszteljük és célzott neuro-gyakorlatokkal (pl. vizuális tréning, vesztibuláris/egyensúlyi ingerek, perifériás idegmobilizáció) fejlesztjük a mozgásszabályozásért felelős rendszereket. Kifejezetten ajánlott krónikus, visszatérő sérülések esetén, a sportteljesítmény maximalizálására (fókusz, egyensúly, robbanékonyság javítása), valamint a gyermekek komplex mozgás- és figyelemfejlesztésének kiegészítéseként.</p>
+        <dl class="svc-meta">
+          <div><dt>Időtartam</dt><dd>50 perc</dd></div>
+          <div><dt>Ár/alkalom</dt><dd class="price">17.000 Ft</dd></div>
+          <div><dt>Helyszín</dt><dd>Perfect Movement, Yogita stúdió</dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="footnotes svc-notes">
+      <p><sup>*</sup>A Mozgató Központ árai eltérőek, azokat az alábbi honlapon találhatod: <a href="https://mozgatokozpont.hu/%C3%A1raink" target="_blank" rel="noopener">mozgatokozpont.hu/áraink</a></p>
+      <p><sup>**</sup> Bérletvásárlásra is van lehetőség (4 alkalmas, 8 alkalmas)</p>
+    </div>
+    <p class="offer-all"><a class="link" href="#ajanlat" data-group="">Összes szolgáltatás mutatása</a></p>
+  </section>
+
+  <section class="quote">
+    <p class="serif">Nem találod, amit keresel? Írj bátran, és együtt kitaláljuk!</p>
+    <a class="btn" href="index.html#kapcsolat">Időpontot kérek</a>
+  </section>
+
+  <footer>
+    <p>© <span id="y">2026</span> Eperjesi Mariann – gyógytorna</p>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <script>
+    (function () {
+      var names = { baba: 'Babáknak', gyerek: 'Gyerekeknek', felnott: 'Felnőtteknek', idosebb: 'Idősebb felnőtteknek' };
+      var cards = document.querySelectorAll('.who-card');
+      var items = document.querySelectorAll('.offer-card');
+      var title = document.getElementById('offer-title');
+      var all = document.querySelector('.offer-all');
+      var hint = document.querySelector('.offer-hint');
+      function show(g, scroll) {
+        if (!names[g]) g = '';
+        cards.forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.group === g ? 'true' : 'false'); });
+        items.forEach(function (it) { it.hidden = g && it.dataset.for.split(' ').indexOf(g) < 0; });
+        title.textContent = g ? names[g] : 'Összes szolgáltatás';
+        all.hidden = !g;
+        hint.hidden = !!g;
+        if (scroll) document.getElementById('ajanlat').scrollIntoView({ behavior: 'smooth' });
+      }
+      document.querySelectorAll('[data-group]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          var g = a.dataset.group;
+          history.replaceState(null, '', g ? '#' + g : location.pathname);
+          show(g, true);
+        });
+      });
+      show(location.hash.slice(1), !!names[location.hash.slice(1)]);
+    })();
+  </script>
+</body>
+</html>
