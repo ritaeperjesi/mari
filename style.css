@@ -410,3 +410,45 @@ a.who-card { display: block; text-decoration: none; color: inherit; cursor: poin
   .prices { padding: 3rem .8rem; }
   .prices-card { padding: .9rem; border-radius: 24px; box-shadow: 5px 5px 0 var(--ink); }
 }
+
+/* ================= Hol? ================= */
+.locs { padding: 4rem clamp(1rem, 5vw, 5rem) 5rem; max-width: 1200px; margin: 0 auto; }
+.district + .district { margin-top: 4rem; }
+.district h2 { margin-bottom: 1.4rem; }
+.district h2 .hand { display: inline-block; background: var(--mint); border: 2px solid var(--ink); border-radius: 999px; padding: .15em .9em; font-size: 1.5rem; transform: rotate(-2deg); }
+.loc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.8rem; }
+.loc-grid.single { grid-template-columns: minmax(0, 760px); }
+.loc-card {
+  background: #fff9f4;
+  border: 2px solid var(--ink);
+  border-radius: 28px;
+  padding: 1.8rem 1.8rem 1.2rem;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+.loc-card h3 { margin-bottom: .3rem; }
+.loc-card p { margin: 0 0 1em; }
+.addr a { font-family: var(--hand); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--pink-deep); }
+.addr a::before { content: "📍 "; }
+.addr a:hover { border-color: var(--ink); }
+.info { background: var(--pink); border-radius: 16px; padding: .8rem 1rem; font-size: .95rem; }
+.dog-note {
+  margin-top: 1.8rem;
+  display: flex; gap: 1.2rem; align-items: flex-start;
+  background: var(--sand);
+  border-radius: 28px;
+  padding: 1.6rem 1.8rem;
+}
+.dog-note p { margin: 0 0 .5rem; }
+.dog-note .hand { font-size: 1.15rem; }
+.paw-icon { flex: none; width: 56px; height: 56px; fill: var(--pink); transform: rotate(-15deg); }
+.parking .hand { font-size: 1.6rem; }
+.parking .serif { font-size: clamp(1.05rem, 2.2vw, 1.3rem); max-width: 40em; line-height: 1.6; letter-spacing: .02em; }
+@media (max-width: 760px) {
+  .loc-grid { grid-template-columns: 1fr; }
+  .dog-note { flex-direction: column; }
+}
+.arrive { padding: 4rem clamp(1rem, 5vw, 5rem) 5rem; }
+.arrive-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 3fr 2fr; gap: 1.8rem; align-items: start; }
+.arrive .label { font-size: 1.1rem; margin-bottom: .6rem; }
+.arrive .tip { background: var(--mint); transform: rotate(1deg); }
+@media (max-width: 760px) { .arrive-grid { grid-template-columns: 1fr; } }
