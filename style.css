@@ -648,3 +648,4 @@ h3 { font-size: 1.25rem; }
 .page-head { background-image: repeating-conic-gradient(var(--pink) 0 25%, transparent 0 50%), url("img/tex/squiggle.svg?v=2"); background-size: 48px 48px, 600px 300px; background-repeat: repeat-x, repeat; background-position: bottom left, 0 0; }
 .brios { background: url("img/tex/ribbons.svg") 0 0 / 700px 700px; }
 .offer { background: url("img/tex/blobs.svg") 0 0 / 800px 800px; }
+.hero { background: var(--mint) url("img/tex/hero-blobs.svg") center / 1400px 900px; }
