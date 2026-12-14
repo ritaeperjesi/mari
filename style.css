@@ -649,3 +649,10 @@ h3 { font-size: 1.25rem; }
 .brios { background: url("img/tex/ribbons.svg") 0 0 / 700px 700px; }
 .offer { background: url("img/tex/blobs.svg") 0 0 / 800px 800px; }
 .hero { background: var(--mint) url("img/tex/hero-blobs.svg") center / 1400px 900px; }
+
+/* Ritmus: mintás szakasz – sima szín – mintás – sima */
+.plain-cream { background: var(--cream) !important; }
+.plain-pink { background: var(--pink) !important; }
+.plain-sand { background: var(--sand) !important; }
+.plain-cream .wavy-bg, .plain-pink .wavy-bg, .plain-sand .wavy-bg { display: none; }
+.schedule.tex-dashes { padding-top: 4rem; padding-bottom: 4rem; }
