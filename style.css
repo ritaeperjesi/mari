@@ -639,3 +639,9 @@ h3 { font-size: 1.25rem; }
   .rules .brios-card { grid-template-columns: 1fr; }
   .rules .brios-photo { max-width: 280px; margin: 0 auto .4rem; }
 }
+
+/* Új textúrák (főoldal) – Mariann színeivel */
+.tex-dots { background: var(--cream) url("img/tex/dots.svg") 0 0 / 400px 400px; }
+.quote.tex-stars { background: url("img/tex/stars.svg") 0 0 / 120px 120px; padding-top: 5rem; padding-bottom: 5rem; }
+.tex-grid { background: url("img/tex/grid.svg") 0 0 / 600px 600px; }
+.tex-dashes { background: url("img/tex/dashes.svg") 0 0 / 360px 360px; }
