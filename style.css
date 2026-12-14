@@ -645,6 +645,6 @@ h3 { font-size: 1.25rem; }
 .quote.tex-stars { background: url("img/tex/stars.svg") 0 0 / 120px 120px; padding-top: 5rem; padding-bottom: 5rem; }
 .tex-grid { background: url("img/tex/grid.svg") 0 0 / 600px 600px; }
 .tex-dashes { background: url("img/tex/dashes.svg") 0 0 / 360px 360px; }
-.page-head { background-image: repeating-conic-gradient(var(--pink) 0 25%, transparent 0 50%), url("img/tex/squiggle.svg"); background-size: 48px 48px, 640px 640px; background-repeat: repeat-x, repeat; background-position: bottom left, 0 0; }
+.page-head { background-image: repeating-conic-gradient(var(--pink) 0 25%, transparent 0 50%), url("img/tex/squiggle.svg"); background-size: 48px 48px, 600px 300px; background-repeat: repeat-x, repeat; background-position: bottom left, 0 0; }
 .brios { background: url("img/tex/ribbons.svg") 0 0 / 700px 700px; }
 .offer { background: url("img/tex/blobs.svg") 0 0 / 800px 800px; }
